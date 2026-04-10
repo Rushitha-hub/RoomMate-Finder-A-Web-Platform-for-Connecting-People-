@@ -1,0 +1,69 @@
+body {
+  font-family: Arial;
+  background: #f7f3ef;
+  margin: 0;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background: #fdf8f5;
+}
+
+.logo span {
+  color: #c8a27a;
+}
+
+.navbar a {
+  margin-left: 15px;
+  text-decoration: none;
+}
+
+.nav-btn {
+  background: #c8a27a;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+}
+
+/* Hero */
+.hero {
+  padding: 60px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #c8a27a;
+  padding: 10px 15px;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+/* Cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* Form */
+.form-box {
+  width: 300px;
+  margin: 100px auto;
+}
+
+.form-box input {
+  display: block;
+  margin: 10px 0;
+  width: 100%;
+  padding: 8px;
+}
